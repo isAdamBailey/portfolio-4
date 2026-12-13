@@ -23,6 +23,20 @@ hero:
     - "A collection of mildly warm takes"
     - "A tab you forgot to close"
     - "A commit history with opinions"
+
+apps:
+  - name: Humspan
+    link: https://humspan.adambailey.io
+    icon: /apps/humspan.svg
+    details: Noise that never loops
+  - name: Roundgarden
+    link: https://roundgarden.adambailey.io
+    icon: /apps/roundgarden.svg
+    details: A garden that goes all the way around
+  - name: FrameBeat
+    link: https://framebeat.adambailey.io
+    icon: /apps/framebeat.png
+    details: Frame drum and step sequencer
 ---
 
 <script setup>

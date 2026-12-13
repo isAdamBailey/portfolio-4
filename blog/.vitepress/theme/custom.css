@@ -1,3 +1,45 @@
 :root {
     --vp-c-brand-1: #135CF7;
 }
+/*
+ * The apps panel uses the hero's image slot. The default theme sizes that
+ * slot for a square logo and puts it above the name on phones, so undo that:
+ * keep the hero text left-aligned and drop the panel below the name.
+ */
+.VPHero.has-image .main {
+    text-align: left;
+}
+
+.VPHero.has-image .main .heading .name,
+.VPHero.has-image .main .heading .text {
+    margin: 0;
+}
+
+.VPHero.has-image .image {
+    order: 3;
+    margin: 40px 0 0;
+}
+
+.VPHero.has-image .image-container {
+    width: auto;
+    height: auto;
+    transform: none;
+}
+
+.VPHero.has-image .image-bg {
+    display: none;
+}
+
+@media (min-width: 960px) {
+    .VPHero.has-image .image {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        margin: 0;
+    }
+
+    .VPHero.has-image .image-container {
+        width: 100%;
+        justify-content: flex-end;
+    }
+}
