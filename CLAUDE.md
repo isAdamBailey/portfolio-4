@@ -19,6 +19,7 @@ There are no tests and no linter. `npm run blog:build` is the only check, and it
 ## Structure
 
 - `blog/index.md`: the home page. It renders `components/ArticleCard.vue` once for each post returned by `blog/blog.data.mjs`.
+- `blog/index.md` frontmatter `apps:` (`name` / `link` / `icon` / `details`) feeds `components/AppsPanel.vue`, the "My apps" panel in the hero. `theme/index.js` puts it in the default theme's `home-hero-image` slot, and `custom.css` overrides that slot's logo sizing so the panel sits right of the name on desktop and below it on phones. App icons live in `blog/public/apps/`.
 - `blog/blog.data.mjs`: a VitePress content loader over `blog/*.md`. It sorts posts by frontmatter `date`, newest first, and **drops any post without `featured: true`**.
 - `blog/blog/*.md`: the articles. The file name is the URL slug (`cleanUrls: true`).
 - `blog/about.md`: a `layout: home` page. The side projects are the `features:` list in its frontmatter (`link` / `title` / `details`). Each `details:` value is on a single line.
